@@ -491,6 +491,7 @@ class AgentTools:
         )
         ga4_rows = self.ga4_tools.get_source_medium_metrics(
             self.session_client_id,
+            self.session_client_id,
             start_date,
             end_date,
         )
