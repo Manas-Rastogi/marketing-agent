@@ -41,5 +41,5 @@ Sample Request:
 
 ## PowerShell SQLite Session Check
 ```powershell
-python -c "import sqlite3; c=sqlite3.connect('data/chat_history.db').cursor(); print([r[0] for r in c.execute('SELECT name FROM sqlite_master WHERE type='table')])"
+python -c "import sqlite3; c=sqlite3.connect('data/chat_history.db').cursor(); print([r[0] for r in c.execute('SELECT name FROM sqlite_master')])"
 ```
