@@ -33,3 +33,8 @@ Configure these before running the API (never commit secrets or API keys):
 
 - `uvicorn app.main:app --reload --port 8080`
 - Endpoint: `POST http://localhost:8080/chat` (SSE stream).
+
+Sample Request:
+```json
+{"client_id": "acme", "session_id": "s-123", "message": "What happened to cost per conversion last week?"}
+```
